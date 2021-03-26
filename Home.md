@@ -1,0 +1,9 @@
+Welcome to the MY_ZURI_EXPERIENCE
+
+ I got into the internship with little idea of how things are going to work based on what I have experienced from HNG  last year ( i couldn't catch up and I dropped out), but the motive I have in my mind has been making the Zuri internship going on smoothly till now.
+My plan for coming into the internship is to get practical experience and training about being a UI/UX Designer because I want to grow this as a career,
+There are currently 17,000+ members that are enrolled for the training, which makes meeting new folks easy… throughout the orientation week, I was able to connect with people from both frontend and design channels… likewise, I have met and chat with numerous folks, engineers, creatives, career adviser, product managers on different channels, whereby we share ideas, guide, and connect.
+Due to the many messages on the channels, newcomers might not get the necessary information they want, but it’s advisable for whoever is getting into a channel to check the pinned message first before typing anything.
+I find out that some are experts in this frontend and design field but are here in the program with us (beginners) so they can be selected for internship opportunities capable of boosting their careers.
+Trust me, you will get to meet a lot of folks with experience, on the Zuri slack platform. I already built a team of designers that where we share ideas and announcements of the latest task to do, Big thanks to this I can't be lost on the platform again.
+I also hope that I can get the hang of this technical article writing in the future because I believe I have the capacity to write great technical articles due to my love for narrating things and teaching people. THANKS https://zuri.team/ for this opportunity.
